@@ -6,9 +6,10 @@
 |Oscar Torres|o.torress@uniandes.edu.co|
 |Daniela Suárez|cd.suarez@uniandes.edu.co|
 
-# Indice
+# Secciones
 
 # Franja de reunión
+La franja de reunion definida por el equipo es **lunes a las 6:30 pm**.
 
 # Reglas de trabajo
 
