@@ -9,7 +9,7 @@
 # Evidencia reuniones
 ## Semana 1
 |Número de reunión|1|
-|---|---|
+|:---|:---|
 |Fecha|Martes, 26 de marzo de 2025|
 |Hora|6:00 pm|
 |Participantes|Daniela Suárez, Angie Roa, Esteban Heredia, Oscar Torres|
