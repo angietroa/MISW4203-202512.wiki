@@ -5,6 +5,7 @@
 # Listado de tareas
 
 # Diseño de UX/UI
+Link a [wireframe](https://www.figma.com/proto/UhNEb2XsRA9F9Ko25WQSo7/Vinilos?node-id=1-3&p=f&t=4k0XoGIz3k6wphqA-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3).
 
 # Evidencia reuniones
 ## Semana 1
