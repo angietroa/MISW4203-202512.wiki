@@ -1,5 +1,5 @@
 # Backlog del producto
-Link a [Backlog](https://github.com/users/angietroa/projects/1/views/1)
+Link a [Backlog].(https://github.com/users/angietroa/projects/1/views/1)
 # Puntos de historia de usuario
 |ID|Título|PHU|
 |:---|:---|:---|
