@@ -1,6 +1,16 @@
 # Backlog del producto
-
+Link a [Backlog](https://github.com/users/angietroa/projects/1/views/1)
 # Puntos de historia de usuario
+|ID|Título|PHU|
+|:---|:---|:---|
+|HU01|Consultar catalogo de álbumes||
+|HU02|Consultar la información detallada de un álbum||
+|HU03|Consultar el listado de artistas||
+|HU04|Consultar la información detallada de un artista||
+|HU05|Consultar listado de coleccionistas||
+|HU07|Crear un album||
+|HU10|Agregar artistas favoritos||
+|HU11|Agregar álbum a coleccionista||
 
 # Listado de tareas
 
