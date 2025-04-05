@@ -3,14 +3,14 @@ Link a [Backlog](https://github.com/users/angietroa/projects/1/views/1).
 # Puntos de historia de usuario
 |ID|Título|PHU|
 |:---|:---|:---|
-|HU01|Consultar catalogo de álbumes||
-|HU02|Consultar la información detallada de un álbum||
-|HU03|Consultar el listado de artistas||
-|HU04|Consultar la información detallada de un artista||
-|HU05|Consultar listado de coleccionistas||
-|HU07|Crear un album||
-|HU10|Agregar artistas favoritos||
-|HU11|Agregar álbum a coleccionista||
+|HU01|Consultar catalogo de álbumes|8|
+|HU02|Consultar la información detallada de un álbum|3|
+|HU03|Consultar el listado de artistas|5|
+|HU04|Consultar la información detallada de un artista|3|
+|HU05|Consultar listado de coleccionistas|5|
+|HU07|Crear un album|5|
+|HU10|Agregar artistas favoritos|5|
+|HU11|Agregar álbum a coleccionista|3|
 
 # Listado de tareas
 
