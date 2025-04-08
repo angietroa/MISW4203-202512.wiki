@@ -58,3 +58,5 @@ Link a [wireframe](https://www.figma.com/proto/UhNEb2XsRA9F9Ko25WQSo7/Vinilos?no
 |Participantes|Daniela Suárez, Angie Roa, Esteban Heredia, Oscar Torres|
 |Temas| * Definir tareas de cada HU <br> * Estimar HUs <br> * De acuerdo con HUs estimadas, se define que HUs irian en el sprint 1, 2 y 3 <br> * Asignar milestone a cada HU y tarea <br> * Asignar tareas a integrantes del equipo |
 |Acuerdos| * Las HUs y tareas tienen un milestone asignado <br> * Cada tarea tiene un responsable para los siguientes 3 sprints |
+
+# Retrospectiva
