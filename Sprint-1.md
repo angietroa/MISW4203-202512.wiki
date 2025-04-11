@@ -1,11 +1,9 @@
-# Sprint 1
-
-## Estrategia de pruebas
+# Estrategia de pruebas
 En este enlace puede encontrar a detalle la estrategia de pruebas definida para el sprint 1.
 
-## Diseño arquitectonico
+# Diseño arquitectonico
 
-## Evidencia de reuniones
-### Semana 3
+# Evidencia de reuniones
+## Semana 3
 
-### Semana 4
+## Semana 4
