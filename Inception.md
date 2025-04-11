@@ -60,3 +60,4 @@ Link a [wireframe](https://www.figma.com/proto/UhNEb2XsRA9F9Ko25WQSo7/Vinilos?no
 |Acuerdos| * Las HUs y tareas tienen un milestone asignado <br> * Cada tarea tiene un responsable para los siguientes 3 sprints |
 
 # Retrospectiva
+En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EQzkPwdhz0lAopW8Juthmh4Bq0pVduMHZPCZlGPXWsTk2w?e=qY8XOl) podrá encontrar detalle de la retrospectiva para la fase de Inception.
