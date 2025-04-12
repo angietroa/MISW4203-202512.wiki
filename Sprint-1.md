@@ -11,7 +11,7 @@ En [este enlace](https://uniandes-my.sharepoint.com/:w:/r/personal/cd_suarez_uni
 
 # Evidencia de reuniones
 ## Semana 3
-[Enlace a video](https://youtu.be/KUmtiVtor4s)
+En este [link](https://youtu.be/KUmtiVtor4s) se puede encontrar la evidencia de la reunión de la semana 3.
 
 ## Semana 4
 Por agregar.
