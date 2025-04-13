@@ -8,6 +8,10 @@ En [este enlace](https://uniandes-my.sharepoint.com/:w:/r/personal/cd_suarez_uni
 ### Diagrama de clases
 ![image](https://github.com/user-attachments/assets/a6b02a26-2234-4bfc-a2cc-1d77c0240f7d)
 
+### Diagrama de paquetes
+<img width="857" alt="image" src="https://github.com/user-attachments/assets/70c90129-25e0-41f3-8a70-adb3bfb48905" />
+
+
 
 # Evidencia de reuniones
 ## Semana 3
