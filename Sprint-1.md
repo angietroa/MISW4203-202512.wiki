@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/a8c5a9bc-6287-456d-a27e-32bcc2d2321e
 ![image](https://github.com/user-attachments/assets/a6b02a26-2234-4bfc-a2cc-1d77c0240f7d)
 
 ### Diagrama de paquetes
-<img width="857" alt="image" src="https://github.com/user-attachments/assets/70c90129-25e0-41f3-8a70-adb3bfb48905" />
+<img width="709" alt="image" src="https://github.com/user-attachments/assets/b068d42a-2d40-48a9-a19a-625836e9df6f" />
 
 # Evidencia de reuniones
 ## Semana 3
