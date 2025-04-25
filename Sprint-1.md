@@ -25,4 +25,4 @@ https://github.com/user-attachments/assets/a8c5a9bc-6287-456d-a27e-32bcc2d2321e
 En este [link](https://youtu.be/KUmtiVtor4s) se puede encontrar la evidencia de la reunión de la semana 3.
 
 ## Semana 4
-Por agregar.
+En este [link](https://youtu.be/oCGk-_XxT3c) se puede encontrar la evidencia de la reunión de la semana 4.
