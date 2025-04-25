@@ -2,8 +2,10 @@
 En [este enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EZnkgOM7SjlKja2ElDN6e1ABRHaAlYKWmBALHJyayfxKrQ?e=ltbh05) puede encontrar a detalle la estrategia de pruebas definida para el sprint 1.
 
 # Resultados estrategia de pruebas
+## Pruebas exploratorias manuales
+Este es el [inventario de pruebas exploratorias manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/cd_suarez_uniandes_edu_co/Ec74Gw7y00dOqplh6TSrYMYBxq4LppuGoGYhe4vaijivdA?e=ivCqXW) realizado.
 
-## Pruebas e2e
+## Pruebas e2e automatizadas
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
 https://github.com/user-attachments/assets/a8c5a9bc-6287-456d-a27e-32bcc2d2321e
