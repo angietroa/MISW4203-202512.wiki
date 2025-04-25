@@ -2,8 +2,11 @@
 En [este enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EZnkgOM7SjlKja2ElDN6e1ABRHaAlYKWmBALHJyayfxKrQ?e=ltbh05) puede encontrar a detalle la estrategia de pruebas definida para el sprint 1.
 
 # Resultados estrategia de pruebas
-Las pruebas realizadas para los escenarios seleccionados fueron exitosas.
 
+## Pruebas e2e
+Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
+
+https://github.com/user-attachments/assets/a8c5a9bc-6287-456d-a27e-32bcc2d2321e
 
 # Diseño arquitectonico
 ### Diagrama de componentes
