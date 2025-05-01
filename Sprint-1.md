@@ -26,3 +26,10 @@ En este [link](https://youtu.be/KUmtiVtor4s) se puede encontrar la evidencia de 
 
 ## Semana 4
 En este [link](https://youtu.be/oCGk-_XxT3c) se puede encontrar la evidencia de la reunión de la semana 4.
+
+# Retrospectiva
+## Burndown chart
+![Burdown chart](https://github.com/user-attachments/assets/1dd438cc-93a6-4ff5-a339-7519bbec5855)
+
+## Texto retrospectivo
+
