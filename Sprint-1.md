@@ -32,4 +32,4 @@ En este [link](https://youtu.be/oCGk-_XxT3c) se puede encontrar la evidencia de 
 ![Burdown chart](https://github.com/user-attachments/assets/1dd438cc-93a6-4ff5-a339-7519bbec5855)
 
 ## Texto retrospectivo
-
+El link con el texto retrospectivo se encuentra [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EYo4KA6WzrRBuxX9ysNR1dABCxq9U0X3oyZktB-P8phLKg?e=wUWcW9).
