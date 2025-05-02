@@ -1,1 +1,6 @@
-Sprint 2
+# Estrategia de pruebas
+
+# Diseño arquitectonico
+
+# Evidencia reuniones
+## Semana 5
