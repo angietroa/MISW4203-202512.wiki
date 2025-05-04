@@ -13,4 +13,4 @@ En [este enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uni
 
 # Evidencia reuniones
 ## Semana 5
-En este [link]() se puede encontrar la evidencia de la reunión de la semana 5.
+En este [link](https://youtu.be/NfjI_t0CjNU?si=-h3OoiK4P7T_oF3G) se puede encontrar la evidencia de la reunión de la semana 5.
