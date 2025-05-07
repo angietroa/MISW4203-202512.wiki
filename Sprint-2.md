@@ -11,9 +11,9 @@ En [este enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uni
 ### Diagrama de paquetes
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/b068d42a-2d40-48a9-a19a-625836e9df6f" />
 
-# Micro-optimizaciones
-
 # Perfilamiento de la aplicación
+
+# Micro-optimizaciones
 
 # Evidencia reuniones
 ## Semana 5
