@@ -13,7 +13,7 @@ En [este enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uni
 
 # Perfilamiento de la aplicación
 
-# Micro-optimizaciones
+# Mejoras de la aplicación
 
 # Evidencia reuniones
 ## Semana 5
