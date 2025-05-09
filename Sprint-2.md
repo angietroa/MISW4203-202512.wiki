@@ -1,6 +1,11 @@
 # Estrategia de pruebas
 En este enlace puede encontrar a detalle la estrategia de pruebas definida para el sprint 2.
 
+# Resultados estrategia de pruebas
+## Pruebas e2e automatizadas
+
+## Pruebas de perfilamiento manuales
+
 # Diseño arquitectonico
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/5dde3de4-e70e-4c9a-991c-83d3b7d9fd52)
@@ -10,8 +15,6 @@ En este enlace puede encontrar a detalle la estrategia de pruebas definida para 
 
 ### Diagrama de paquetes
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/b068d42a-2d40-48a9-a19a-625836e9df6f" />
-
-# Perfilamiento de la aplicación
 
 # Mejoras de la aplicación
 
