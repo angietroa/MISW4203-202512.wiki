@@ -21,3 +21,6 @@ En este [link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_roap_uniandes
 # Evidencia reuniones
 ## Semana 5
 En este [link](https://youtu.be/NfjI_t0CjNU?si=-h3OoiK4P7T_oF3G) se puede encontrar la evidencia de la reunión de la semana 5.
+
+## Semana 6
+En este [link](https://youtu.be/1ImygCS-v8I) se puede encontrar la evidencia de la reunión de la semana 5.
