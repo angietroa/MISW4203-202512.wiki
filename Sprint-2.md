@@ -8,7 +8,7 @@ Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/
 https://github.com/user-attachments/assets/e0fe4559-ca65-4501-a9a9-39257be3ea13
 
 ## Pruebas de perfilamiento manuales
-En este [link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_roap_uniandes_edu_co/EayT2UnqAvRPnJ-zS50auOsBM584RuLaVRxtV5M0MfAiAQ?e=Pp283a) se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
+En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/e_herediar_uniandes_edu_co/Ef2ZkvJxt3JCm_X7RxkRBF0B-S-0EvDcy_LOFMeqZt0Ung?e=Tgm02E) se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 # Diseño arquitectonico
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/5dde3de4-e70e-4c9a-991c-83d3b7d9fd52)
