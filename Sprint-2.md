@@ -5,7 +5,7 @@ En este enlace puede encontrar a detalle la estrategia de pruebas definida para 
 ## Pruebas e2e automatizadas
 
 ## Pruebas de perfilamiento manuales
-
+En este [link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_roap_uniandes_edu_co/EayT2UnqAvRPnJ-zS50auOsBM584RuLaVRxtV5M0MfAiAQ?e=Pp283a) se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 # Diseño arquitectonico
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/5dde3de4-e70e-4c9a-991c-83d3b7d9fd52)
