@@ -3,6 +3,9 @@ En este enlace puede encontrar a detalle la estrategia de pruebas definida para 
 
 # Resultados estrategia de pruebas
 ## Pruebas e2e automatizadas
+Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
+
+https://github.com/user-attachments/assets/e0fe4559-ca65-4501-a9a9-39257be3ea13
 
 ## Pruebas de perfilamiento manuales
 En este [link](https://uniandes-my.sharepoint.com/:w:/g/personal/a_roap_uniandes_edu_co/EayT2UnqAvRPnJ-zS50auOsBM584RuLaVRxtV5M0MfAiAQ?e=Pp283a) se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
