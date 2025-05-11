@@ -20,6 +20,7 @@ En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/e_herediar_unia
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/b068d42a-2d40-48a9-a19a-625836e9df6f" />
 
 # Mejoras de la aplicación
+A continuación en este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVIehzvf689Nj96gNErsQk4BnpIUkayM2HCAKOOUnShiOg?e=vS0Wsu) se puede encontrar las mejoras hechas a la aplicación en cuanto a micro-optimizaciones, corutinas, cache y weak references.
 
 # Evidencia reuniones
 ## Semana 5
