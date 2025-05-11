@@ -1,5 +1,5 @@
 # Estrategia de pruebas
-En este enlace puede encontrar a detalle la estrategia de pruebas definida para el sprint 2.
+En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVd6YZ8zztdPgDNKvdppMvkBVk4C6MW23bgnXV1Tnh5Zfw?e=5inHH8) puede encontrar a detalle la estrategia de pruebas definida para el sprint 2.
 
 # Resultados estrategia de pruebas
 ## Pruebas e2e automatizadas
