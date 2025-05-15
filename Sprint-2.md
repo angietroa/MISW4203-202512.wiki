@@ -28,3 +28,8 @@ En este [link](https://youtu.be/NfjI_t0CjNU?si=-h3OoiK4P7T_oF3G) se puede encont
 
 ## Semana 6
 En este [link](https://youtu.be/1ImygCS-v8I) se puede encontrar la evidencia de la reunión de la semana 6.
+
+# Retrospectiva
+## Burndown Chart
+![image](https://github.com/user-attachments/assets/2bb586e1-086f-482e-830a-fdf3118702f1)
+
