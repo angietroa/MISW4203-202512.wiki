@@ -5,7 +5,7 @@ En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uni
 ## Pruebas e2e automatizadas
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
-## Pruebas de perfilamiento manuales(_por completar_)
+## Pruebas de perfilamiento manuales (_por completar_)
 En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 
 # Diseño arquitectonico
