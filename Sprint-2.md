@@ -33,3 +33,5 @@ En este [link](https://youtu.be/1ImygCS-v8I) se puede encontrar la evidencia de 
 ## Burndown Chart
 ![image](https://github.com/user-attachments/assets/2bb586e1-086f-482e-830a-fdf3118702f1)
 
+## Texto retrospectivo
+El link con el texto retrospectivo se encuentra [aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVMvRsV83mVGtkPPu_5XlXoBnS8FCdKQnMkkVZtc3PTUyg?e=bFH7sE).
