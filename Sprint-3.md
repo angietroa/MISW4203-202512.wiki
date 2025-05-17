@@ -2,7 +2,7 @@
 En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVwmC219wEVKp33lI4NDN-YBlfcqG8E4B31g0qeVo--7KQ?e=nM9MoV) puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
 
 # Resultados estrategia de pruebas (_por completar_)
-## Pruebas e2e automatizadas
+## Pruebas e2e automatizadas (_por completar_)
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
 ## Pruebas de perfilamiento manuales (_por completar_)
