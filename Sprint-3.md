@@ -28,7 +28,5 @@ En este [link](https://youtu.be/sgw3ceEbios) se puede encontrar la evidencia de 
 ## Semana 8
 En este [link]() se puede encontrar la evidencia de la reunión de la semana 8.
 
-# Retrospectiva
-## Burndown Chart
 
 
