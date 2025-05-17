@@ -1,13 +1,13 @@
 # Estrategia de pruebas
-En este [enlace]() puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
+En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVwmC219wEVKp33lI4NDN-YBlfcqG8E4B31g0qeVo--7KQ?e=nM9MoV) puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
 
 # Resultados estrategia de pruebas
 ## Pruebas e2e automatizadas
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
-
 ## Pruebas de perfilamiento manuales
 En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
+
 # Diseño arquitectonico
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/5dde3de4-e70e-4c9a-991c-83d3b7d9fd52)
