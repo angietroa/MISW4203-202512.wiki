@@ -1,11 +1,11 @@
 # Estrategia de pruebas
 En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVwmC219wEVKp33lI4NDN-YBlfcqG8E4B31g0qeVo--7KQ?e=nM9MoV) puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
 
-# Resultados estrategia de pruebas
+# Resultados estrategia de pruebas (_por completar_)
 ## Pruebas e2e automatizadas
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
-## Pruebas de perfilamiento manuales
+## Pruebas de perfilamiento manuales(_por completar_)
 En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 
 # Diseño arquitectonico
@@ -18,14 +18,14 @@ En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo s
 ### Diagrama de paquetes
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/b068d42a-2d40-48a9-a19a-625836e9df6f" />
 
-# Mejoras de la aplicación
+# Mejoras de la aplicación (_por completar_)
 
 
 # Evidencia reuniones
 ## Semana 7
 En este [link](https://youtu.be/sgw3ceEbios) se puede encontrar la evidencia de la reunión de la semana 7.
 
-## Semana 8
+## Semana 8 (_por completar_)
 En este [link]() se puede encontrar la evidencia de la reunión de la semana 8.
 
 
