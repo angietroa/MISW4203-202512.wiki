@@ -1,5 +1,5 @@
 # Estrategia de pruebas
-En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVwmC219wEVKp33lI4NDN-YBlfcqG8E4B31g0qeVo--7KQ?e=nM9MoV) puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
+En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVD2uA5teaBHlrpOnSjqchcBHPyuKho5kw6tkzEX63_DKA?e=t1XgCb) puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
 
 # Resultados estrategia de pruebas (_por completar_)
 ## Pruebas e2e automatizadas (_por completar_)
