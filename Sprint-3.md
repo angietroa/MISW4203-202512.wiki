@@ -27,8 +27,8 @@ En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo s
 ## Semana 7
 En este [link](https://youtu.be/sgw3ceEbios) se puede encontrar la evidencia de la reunión de la semana 7.
 
-## Semana 8 (_por completar_)
-En este [link]() se puede encontrar la evidencia de la reunión de la semana 8.
+## Semana 8 
+En este [link](https://youtu.be/AD8pDLwI3EA) se puede encontrar la evidencia de la reunión de la semana 8.
 
 
 
