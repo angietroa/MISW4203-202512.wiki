@@ -5,6 +5,8 @@ En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uni
 ## Pruebas e2e automatizadas (_por completar_)
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
+https://github.com/user-attachments/assets/b57534d7-8dd8-451e-b9c6-f185d9782919
+
 ## Pruebas de perfilamiento manuales (_por completar_)
 En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 
