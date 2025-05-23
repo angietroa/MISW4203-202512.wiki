@@ -10,6 +10,9 @@ https://github.com/user-attachments/assets/b57534d7-8dd8-451e-b9c6-f185d9782919
 ## Pruebas de perfilamiento manuales (_por completar_)
 En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 
+## Pruebas de accesibilidad
+En este [link](https://uniandes-my.sharepoint.com/:w:/r/personal/a_roap_uniandes_edu_co/Documents/Reporte%20de%20accesibilidad.docx?d=w2f864f3c496246b6b8b3d3b9ecaa7bd3&csf=1&web=1&e=L8Ya5D) se puede encontrar el reporte de las pruebas de accesibilidad realizadas con Lint, TalkBack y la aplicación de pruebas de accesibilidad
+
 # Diseño arquitectonico
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/5dde3de4-e70e-4c9a-991c-83d3b7d9fd52)
