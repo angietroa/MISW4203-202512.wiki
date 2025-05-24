@@ -17,7 +17,7 @@ En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_unian
 En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EWgIswMlSCdMihBPURwczawBaYjyQnFYCS0lN7K6GRkn_A?e=fxiV5P) se puede encontrar el reporte de las pruebas de reconocimiento realizadas con Android Monkey y Firebase Test Lab.
 
 # Buenas practicas para gestión de memoria y micro-optimizaciones
-_**Por completar.**_
+En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EX38arn-j-lLs-Awy4-STakBhxBxPuoRN9gkguQNsP1QPw?e=Uh7DUf) podrá encontrar las buenas practicas para la gestión de memoría y micro-optimizaciones.
 
 # Diseño arquitectonico
 ### Diagrama de componentes
