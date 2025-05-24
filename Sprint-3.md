@@ -1,17 +1,20 @@
 # Estrategia de pruebas
 En este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EVD2uA5teaBHlrpOnSjqchcBHPyuKho5kw6tkzEX63_DKA?e=t1XgCb) puede encontrar a detalle la estrategia de pruebas definida para el sprint 3.
 
-# Resultados estrategia de pruebas (_por completar_)
-## Pruebas e2e automatizadas (_por completar_)
+# Resultados estrategia de pruebas
+## Pruebas e2e automatizadas
 Las pruebas realizadas para los [escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/a_roap_uniandes_edu_co/EbVZUSR3JfJOpfZpnB2DjzUBBmdNwTq0nn_E5L8ezcMO8g?e=dCIj0g) seleccionados fueron exitosas.
 
 https://github.com/user-attachments/assets/b57534d7-8dd8-451e-b9c6-f185d9782919
 
-## Pruebas de perfilamiento manuales (_por completar_)
-En este [link]() se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
+## Pruebas de perfilamiento
+En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EfAzhVShOHdBlmZEW72y6UIBbXF3nFdN-9iUkL6XxKuxwQ?e=mSb7lk) se puede encontrar la evidencia del perfilamiento que se hizo sobre los 3 dispositivos y sus respectivas características.
 
 ## Pruebas de accesibilidad
-En este [link](https://uniandes-my.sharepoint.com/:w:/r/personal/a_roap_uniandes_edu_co/Documents/Reporte%20de%20accesibilidad.docx?d=w2f864f3c496246b6b8b3d3b9ecaa7bd3&csf=1&web=1&e=L8Ya5D) se puede encontrar el reporte de las pruebas de accesibilidad realizadas con Lint, TalkBack y la aplicación de pruebas de accesibilidad
+En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EYEoK4BF3S5HvtMWJeDikfgBwMQi8_5k6Hsi_ksrGqa9VA?e=Vhe56O) se puede encontrar el reporte de las pruebas de accesibilidad realizadas con Lint, TalkBack y la aplicación de pruebas de accesibilidad
+
+## Pruebas de reconocimiento
+En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EWgIswMlSCdMihBPURwczawBaYjyQnFYCS0lN7K6GRkn_A?e=fxiV5P) se puede encontrar el reporte de las pruebas de reconocimiento realizadas con Android Monkey y Firebase Test Lab.
 
 # Diseño arquitectonico
 ### Diagrama de componentes
