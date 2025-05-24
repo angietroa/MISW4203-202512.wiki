@@ -16,6 +16,9 @@ En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_unian
 ## Pruebas de reconocimiento
 En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_uniandes_edu_co/EWgIswMlSCdMihBPURwczawBaYjyQnFYCS0lN7K6GRkn_A?e=fxiV5P) se puede encontrar el reporte de las pruebas de reconocimiento realizadas con Android Monkey y Firebase Test Lab.
 
+# Buenas practicas para gestión de memoria y micro-optimizaciones
+_**Por completar.**_
+
 # Diseño arquitectonico
 ### Diagrama de componentes
 ![image](https://github.com/user-attachments/assets/5dde3de4-e70e-4c9a-991c-83d3b7d9fd52)
@@ -25,9 +28,6 @@ En este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/cd_suarez_unian
 
 ### Diagrama de paquetes
 <img width="709" alt="image" src="https://github.com/user-attachments/assets/b068d42a-2d40-48a9-a19a-625836e9df6f" />
-
-# Mejoras de la aplicación (_por completar_)
-
 
 # Evidencia reuniones
 ## Semana 7
